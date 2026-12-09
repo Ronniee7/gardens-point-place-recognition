@@ -1,0 +1,17 @@
+{
+    "day_left": {
+        "count": 200,
+        "first_image": "Image000.jpg",
+        "last_image": "Image199.jpg"
+    },
+    "day_right": {
+        "count": 200,
+        "first_image": "Image000.jpg",
+        "last_image": "Image199.jpg"
+    },
+    "night_right": {
+        "count": 200,
+        "first_image": "Image000.jpg",
+        "last_image": "Image199.jpg"
+    }
+}

@@ -1,0 +1,4 @@
+criterion,tolerance_frames,pretrained_recall_at_1,pretrained_recall_at_5,siamese_recall_at_1,siamese_recall_at_5
+Exact,0,10.0,30.0,10.0,36.67
+Within ±3 frames,3,40.0,70.0,50.0,83.33
+Within ±10 frames,10,66.67,100.0,76.67,96.67
